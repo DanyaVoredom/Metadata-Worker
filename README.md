@@ -5,7 +5,7 @@
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![platform](https://img.shields.io/badge/platform-windows%20%7C%20linux%20%7C%20macos-lightgrey)
 ![license](https://img.shields.io/badge/license-MIT-green)
-![codeberg](https://img.shields.io/badge/Codeberg-repo-blue?logo=codeberg)
+![github](https://img.shields.io/badge/GitHub-repo-blue?logo=github)
 
 <a id="english"></a>
 
@@ -27,7 +27,7 @@ thanks to [Michel-M](https://github.com/Michel-M-code) for his [Metadata-Decrypt
 ### run
 
 ```
-git clone https://codeberg.org/DanyaVoredom/Metadata-Worker
+git clone https://github.com/DanyaVoredom/Metadata-Worker
 ```
 
 and:
@@ -89,7 +89,7 @@ telegram: [@DanyaVoredom](https://t.me/DanyaVoredom)
 ### запуск
 
 ```
-git clone https://codeberg.org/DanyaVoredom/Metadata-Worker
+git clone https://github.com/DanyaVoredom/Metadata-Worker
 ```
 
 потом:
